@@ -8,7 +8,7 @@ watchlist: list[Media] = [
       TvShow("Chernobyl", "Craig Mazin", 2019, 5, 65, 9.3),
 ] # type: ignore
 
-total_minutes = 0
+total_minutes = 6
 
 for item in watchlist:
       print(item)
