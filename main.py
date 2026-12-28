@@ -1,5 +1,6 @@
 from models import Movie, TvShow, Media
 
+
 watchlist: list[Media] = [
       Movie("Inception", "Christopher Nolan", 2010, 148, 8.8),
       TvShow("Breaking Bad", "Vince Gilligan", 2008, 62, 47, 9.5),
