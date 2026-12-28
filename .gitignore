@@ -1,0 +1,5 @@
+# / oznaka da su u pitanju folderi
+
+__pycache__/
+*.py[cod]
+.vscode/
