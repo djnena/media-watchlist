@@ -1,5 +1,6 @@
 from models import Movie, TvShow, Media
 
+
 watchlist: list[Media] = [
       Movie("Inception", "Christopher Nolan", 2010, 148, 8.8),
       TvShow("Breaking Bad", "Vince Gilligan", 2008, 62, 47, 9.5),
@@ -7,7 +8,7 @@ watchlist: list[Media] = [
       TvShow("Chernobyl", "Craig Mazin", 2019, 5, 65, 9.3),
 ] # type: ignore
 
-total_minutes = 6
+total_minutes = 0
 
 for item in watchlist:
       print(item)
